@@ -18,7 +18,7 @@ Components in the center: I grouped the chip, capacitor, resistor and LED in the
 Outline and silkscreen: I used a rectangular outline that wraps around the antenna and added my name in silkscreen to make it a personal business card.
 Bill of materials (BOM)
 
-Cost of ordering the boards from JLCPCB: $2.00 USD for 5 units (green, 1.6 mm, OSP finish), shipping not included.
+Cost of ordering the boards from JLCPCB: $25.00 USD for 5 units (green, 1.6 mm, OSP finish), shipping not included.
 
 Reference	Component	Quantity
 U1	NT3H2111W0FHKH (NFC chip)	1
@@ -58,7 +58,7 @@ Componentes en el centro: agrupé el chip, el condensador, la resistencia y el L
 Contorno y serigrafía: usé un contorno rectangular que envuelve la antena y puse mi nombre en serigrafía para que sea una tarjeta de presentación personal.
 Lista de materiales (BOM)
 
-Costo de pedir las placas a JLCPCB: $2.00 USD por 5 unidades (verde, 1.6 mm, acabado OSP), sin envío.
+Costo de pedir las placas a JLCPCB: $25.00 USD por 5 unidades (verde, 1.6 mm, acabado OSP), sin envío.
 
 Referencia	Componente	Cantidad
 U1	NT3H2111W0FHKH (chip NFC)	1
