@@ -1,43 +1,63 @@
-# NFC-business-card-PCB
+# NFC Business Card PCB
 
-Tarjeta de presentación NFC hecha como PCB en KiCad: al acercarla a un teléfono, le envía un enlace. Proyecto del Día 3 de Adviento.
+## English
 
-## Descripción
+An NFC business card designed in KiCad. When tapped with a compatible phone, its NT3H2111 NFC chip shares a link stored on the chip, with no battery required. The card uses a 25 × 48 mm spiral antenna made from copper traces around the board edge to maximize the coil area and reading range. A via routes the inner end of the antenna to the chip on the opposite copper layer, while the chip, capacitor, resistor, and LED sit in the center to keep the antenna area clear. The rectangular outline and the maker's name on the silkscreen make the PCB a personal business card.
 
-Esta tarjeta usa el chip NFC NT3H2111W0FHKH conectado a una antena en espiral de 25x48 mm, dibujada con pistas de cobre en el borde de la placa. Al tocarla con un teléfono, este alimenta el chip y lee el enlace guardado en él, sin necesidad de batería.
+### Bill of materials and manufacturing cost
 
-Decisiones de diseño:
+The JLCPCB board order is **$25 USD for 5 boards**. The order with shipping is **$60 USD total** (shipping included). These amounts cover the bare PCBs; electronic components are purchased and soldered separately. See the exported BOM at [`production/bom.csv`](production/bom.csv) and the manufacturing Gerbers and drill files in [`production/JLCPCB-Gerbers/`](production/JLCPCB-Gerbers/).
 
-- **Antena en espiral por el borde:** la puse rodeando toda la placa para aprovechar el espacio y tener la mayor superficie de bobina posible, lo que mejora el alcance de lectura.
-- **Vía para el extremo interior de la antena:** el extremo interior de la espiral tenía que llegar al chip sin cruzar las demás pistas, así que usé una vía para pasar a la otra capa de cobre y evitar un cortocircuito.
-- **Componentes en el centro:** agrupé el chip, el condensador, la resistencia y el LED en el centro para dejar libre el área de la antena.
-- **Contorno y serigrafía:** usé un contorno rectangular que envuelve la antena y puse mi nombre en serigrafía para que sea una tarjeta de presentación personal.
-
-## Lista de materiales (BOM)
-
-Costo de pedir las placas a JLCPCB: **$2.00 USD por 5 unidades** (verde, 1.6 mm, acabado OSP), sin envío.
-
-| Referencia | Componente | Cantidad |
-|---|---|---|
-| U1 | NT3H2111W0FHKH (chip NFC) | 1 |
-| AE1 | Antena NFC 25x48 mm (pistas en la PCB) | 1 |
-| C1 | Condensador 220n | 1 |
-| R1 | Resistencia 47 | 1 |
+| Reference | Component | Quantity |
+|---|---|---:|
+| U1 | NT3H2111W0FHKH NFC chip | 1 |
+| AE1 | 25 × 48 mm NFC antenna (PCB copper traces) | 1 |
+| C1 | 220 nF capacitor | 1 |
+| R1 | 47 Ω resistor | 1 |
 | D1 | LED | 1 |
 
-Los componentes se sueldan aparte, no van incluidos en el pedido de placas. El archivo completo está en [`production/bom.csv`](production/bom.csv).
+### Screenshots
 
-## Capturas
+**Schematic**
 
-### Esquema
+![Schematic](imagenes/esquema.png)
 
-![Esquema](imagenes/esquema.png)
-
-### PCB
+**PCB**
 
 ![PCB](imagenes/pcb.png)
 
-### Vista 3D
+**3D view**
+
+![3D view](imagenes/3d.png)
+
+---
+
+## Español
+
+Tarjeta de presentación NFC diseñada en KiCad. Al acercarla a un teléfono compatible, el chip NFC NT3H2111 comparte un enlace guardado en él, sin necesitar batería. La tarjeta usa una antena en espiral de 25 × 48 mm formada por pistas de cobre alrededor del borde para maximizar el área de la bobina y el alcance de lectura. Una vía lleva el extremo interior de la antena al chip por la otra capa de cobre, mientras que el chip, el condensador, la resistencia y el LED están en el centro para dejar libre el área de la antena. El contorno rectangular y el nombre del creador en la serigrafía convierten la PCB en una tarjeta personal.
+
+### Lista de materiales y costo de fabricación
+
+El pedido de placas a JLCPCB cuesta **25 USD por 5 placas**. El pedido con envío cuesta **60 USD en total** (envío incluido). Estos valores cubren las PCB sin componentes; los componentes electrónicos se compran y sueldan por separado. Consulta el BOM exportado en [`production/bom.csv`](production/bom.csv) y los Gerbers y archivos de taladro en [`production/JLCPCB-Gerbers/`](production/JLCPCB-Gerbers/).
+
+| Referencia | Componente | Cantidad |
+|---|---|---:|
+| U1 | Chip NFC NT3H2111W0FHKH | 1 |
+| AE1 | Antena NFC de 25 × 48 mm (pistas en la PCB) | 1 |
+| C1 | Condensador de 220 nF | 1 |
+| R1 | Resistencia de 47 Ω | 1 |
+| D1 | LED | 1 |
+
+### Capturas
+
+**Esquema**
+
+![Esquema](imagenes/esquema.png)
+
+**PCB**
+
+![PCB](imagenes/pcb.png)
+
+**Vista 3D**
 
 ![Vista 3D](imagenes/3d.png)
-
